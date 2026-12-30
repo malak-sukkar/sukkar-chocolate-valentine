@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A chocolate heart, a hidden surprise, a moment to remember. Create your Sukkar Chocolate Valentine's gift box."
+    />
+    <title>Valentine Surprise | Sukkar Chocolate</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body>
+    <div class="announcement">
+      A little chocolate. A big surprise. <span>VALENTINE’S COLLECTION</span>
+    </div>
+
+    <header>
+      <a class="brand" href="#" aria-label="Sukkar Chocolate home">
+        <span class="brand-logo" aria-hidden="true"></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#inside">The experience</a>
+        <a href="#contact">Contact</a>
+        <a class="button small" href="#create">Create your box</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">MADE FOR YOUR SWEETEST SOMEONE</p>
+          <h1>Break the heart.<br /><em>Reveal the love.</em></h1>
+          <p class="intro">
+            A handmade chocolate heart with a surprise only you know. Give them
+            a little hammer — and a moment they’ll never forget.
+          </p>
+          <div class="hero-price">
+            <strong>£25</strong>
+            <span
+              >Heart + gift box + wooden hammer<br />Optional fillings
+              pricedseparately</span
+            >
+          </div>
+          <a class="button" href="#create">Create your Valentine box</a>
+          <p class="micro">Your gift. Their surprise. One sweet reveal.</p>
+        </div>
+
+        <div class="hero-art">
+          <img
+            id="heroImage"
+            src="assets/red-heart.jpeg"
+            alt="Red Valentine's chocolate smash heart in a gift box with a wooden hammer"
+          />
+          <span class="image-label">THE SMASH HEART BOX</span>
+          <div class="photo-options" aria-label="View heart designs">
+            <button
+              class="photo-choice active"
+              data-photo="red"
+              aria-pressed="true"
+            >
+              Red heart
+            </button>
+            <button
+              class="photo-choice"
+              data-photo="white"
+              aria-pressed="false"
+            >
+              White heart
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="ribbon">
+        <span>HANDMADE WITH LOVE</span><span>YOUR SURPRISE INSIDE</span
+        ><span>A GIFT TO REMEMBER</span>
+      </div>
+
+      <section class="experience section" id="inside">
+        <div class="section-heading">
+          <p class="eyebrow">MORE THAN A BOX OF CHOCOLATES</p>
+          <h2>The sweetest way<br />to keep a secret.</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span class="step-number">01</span>
+            <h3>Choose your heart</h3>
+            <p>
+              A red or white chocolate heart, beautifully presented with its own
+              wooden hammer.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">02</span>
+            <h3>Hide something special</h3>
+            <p>
+              Choose our chocolates, bring a small gift of your own, or leave
+              the heart empty.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">03</span>
+            <h3>Smash. Smile. Surprise.</h3>
+            <p>
+              Let them break the chocolate shell and discover the thoughtful
+              surprise inside.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="included section">
+        <div class="included-photo">
+          <img
+            src="assets/white-heart.jpeg"
+            alt="White chocolate Valentine's heart with red lettering, miniature chocolates and a hammer"
+            loading="lazy"
+          />
+        </div>
+        <div>
+          <p class="eyebrow">ONE BOX. ENDLESS POSSIBILITIES.</p>
+          <h2>We make the heart.<br /><em>You make it personal.</em></h2>
+          <p>
+            The fixed base price includes the chocolate heart, gift box and
+            wooden hammer. Anything placed inside is separate.
+          </p>
+          <ul class="includes">
+            <li>Handmade chocolate heart</li>
+            <li>Gift box & wooden hammer</li>
+            <li>Your choice of optional filling</li>
+          </ul>
+          <div class="note">
+            A ring, jewellery or a handwritten note? You can provide your own
+            small surprise. Gifts must fit safely inside the heart; suitability
+            is confirmed before ordering.
+          </div>
+          <p class="caption">
+            Photos show styled examples. Extra sweets and decorations are not
+            included in the base price.
+          </p>
+        </div>
+      </section>
+
+      <section class="builder section" id="create">
+        <div class="section-heading">
+          <p class="eyebrow">LET’S MAKE IT YOURS</p>
+          <h2>Create your Valentine box</h2>
+          <p>Start with the heart. Choose the secret inside.</p>
+        </div>
+
+        <div class="builder-grid">
+          <form id="boxForm">
+            <fieldset>
+              <legend><span>01</span> Choose your heart</legend>
+              <div class="choices two">
+                <label class="choice">
+                  <input
+                    type="radio"
+                    name="heart"
+                    value="Red heart"
+                    checked
+                  /><span class="color red"></span
+                  ><span>Red heart<small>A classic Valentine</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="heart" value="White heart" /><span
+                    class="color white"
+                  ></span
+                  ><span>White heart<small>A softer kind of sweet</small></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>02</span> What’s inside?</legend>
+              <div class="choices">
+                <label class="choice"
+                  ><input
+                    type="radio"
+                    name="filling"
+                    value="empty"
+                    checked
+                  /><span
+                    >Empty heart<small>Just the chocolate heart</small></span
+                  ><strong>Included</strong></label
+                ><label class="choice"
+                  ><input type="radio" name="filling" value="chocolates" /><span
+                    >Chocolate selection<small
+                      >6 assorted mini chocolates</small
+                    ></span
+                  ><strong>+ £6</strong></label
+                ><label class="choice"
+                  ><input type="radio" name="filling" value="sweets" /><span
+                    >Chocolate & sweets<small
+                      >A mixed sweet surprise</small
+                    ></span
+                  ><strong>+ £10</strong></label
+                ><label class="choice"
+                  ><input type="radio" name="filling" value="own" /><span
+                    >I’ll provide my own gift<small
+                      >A small gift with a big meaning</small
+                    ></span
+                  ><strong>+ £0</strong></label
+                >
+              </div>
+              <div class="note hidden" id="giftNote">
+                Your own gift is not included in our price. We’ll need to agree
+                its size and arrange how you provide it before a real order is
+                confirmed.
+              </div>
+              <label class="field hidden" id="giftField"
+                >Tell us about your gift<textarea
+                  id="giftDescription"
+                  maxlength="300"
+                  placeholder="For example: a ring in a small box"
+                ></textarea>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend><span>03</span> The finishing touches</legend>
+              <label class="field"
+                >Gift message <span class="optional">(optional)</span
+                ><textarea
+                  id="message"
+                  maxlength="160"
+                  placeholder="A little message for someone special…"
+                ></textarea>
+              </label>
+              <div class="finish-row">
+                <div>
+                  <label for="quantity">Number of boxes</label>
+                  <div class="quantity">
+                    <button
+                      type="button"
+                      id="minus"
+                      aria-label="Decrease quantity"
+                    >
+                      −
+                    </button>
+                    <input
+                      id="quantity"
+                      type="number"
+                      min="1"
+                      max="20"
+                      value="1"
+                      aria-label="Number of boxes"
+                    />
+                    <button
+                      type="button"
+                      id="plus"
+                      aria-label="Increase quantity"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+                <label class="field"
+                  >Preferred date<input id="date" type="date" required
+                /></label>
+              </div>
+
+              <fieldset class="fulfilment">
+                <legend>How would you like your box?</legend>
+                <label
+                  ><input
+                    name="method"
+                    type="radio"
+                    value="Collection"
+                    checked
+                  />
+                  Collection</label
+                >
+                <label
+                  ><input name="method" type="radio" value="Delivery" />
+                  Delivery</label
+                >
+              </fieldset>
+              <p class="caption">
+                Please order at least 3 days before your preferred date so we
+                have time to prepare your box. Preferred dates are subject to
+                availability. Delivery charges,
+                if applicable, are confirmed separately.
+              </p>
+            </fieldset>
+
+            <button class="button mobile-review" type="submit">
+              Review your box
+            </button>
+          </form>
+          <aside class="summary">
+            <p class="eyebrow">YOUR LITTLE SECRET</p>
+            <img
+              id="summaryImage"
+              src="assets/red-heart.jpeg"
+              alt="Selected red heart gift box"
+            />
+            <h3>Your Valentine box</h3>
+            <p id="selection">Red heart · Empty heart</p>
+            <div class="bill">
+              <div>
+                <span>Heart, box & hammer</span>
+                <span id="base">£25</span>
+              </div>
+              <div>
+                <span id="extrasLabel">Optional filling</span>
+                <span id="extras">£0</span>
+              </div>
+              <div>
+                <span>Number of boxes</span>
+                <span id="count">1</span>
+              </div>
+              <div class="total">
+                <span>Subtotal</span>
+                <strong id="total">£25</strong>
+              </div>
+            </div>
+            <p class="caption">
+              Delivery, if chosen, is additional. All prices shown are sample
+              prices for this prototype.
+            </p>
+            <button class="button full" type="submit" form="boxForm">
+              Review your box
+            </button>
+            <p class="summary-note">
+              Heart + hammer + box are always included.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="faq section">
+        <div>
+          <p class="eyebrow">A FEW SWEET DETAILS</p>
+          <h2>Before the big reveal</h2>
+        </div>
+        <div>
+          <details>
+            <summary>Is the filling included in the base price?</summary>
+            <p>
+              No. The base price covers the chocolate heart, gift box and wooden
+              hammer. Our chocolate and sweet fillings have separate prices
+              shown when you choose them.
+            </p>
+          </details>
+          <details>
+            <summary>Can I hide any gift inside?</summary>
+            <p>
+              You can provide a small, suitable gift. Its size must be checked
+              first. Large items, fragile items or anything unsuitable for
+              contact with food may not be accepted. Personal gifts should be
+              safely wrapped.
+            </p>
+          </details>
+          <details>
+            <summary>What about allergies?</summary>
+            <p>
+              Ask us about ingredients and allergens before placing a real
+              order. Do not assume a product is suitable for an allergy from its
+              colour or description.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div>
+          <p class="eyebrow">LET’S PLAN YOUR SURPRISE</p>
+          <h2>Something on your mind?</h2>
+          <p>
+            Questions about a gift, a filling or collection?<br />Leave a note
+            and let’s make it special.
+          </p>
+        </div>
+        <form id="contactForm">
+          <label class="field"
+            >Your name<input
+              required
+              name="name"
+              autocomplete="name"
+              placeholder="Name"
+          /></label>
+          <label class="field"
+            >Email address<input
+              required
+              type="email"
+              name="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+          /></label>
+          <label class="field"
+            >Your message<textarea
+              required
+              name="message"
+              placeholder="Tell us what you have in mind…"
+            ></textarea>
+          </label>
+          <button class="button" type="submit">Preview enquiry</button>
+          <p id="contactStatus" class="caption" role="status">
+            Demo form — enquiries are not sent.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#" aria-label="Sukkar Chocolate home"
+        ><span class="brand-logo" aria-hidden="true"></span
+      ></a>
+      <p>A little love, wrapped in chocolate.</p>
+      <span>Valentine’s collection · Interactive prototype</span>
+    </footer>
+
+    <dialog id="reviewDialog">
+      <button class="close" type="button" aria-label="Close order review">
+        ×
+      </button>
+      <div id="reviewContent"></div>
+    </dialog>
+  </body>
+</html>
